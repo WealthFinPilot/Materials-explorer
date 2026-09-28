@@ -5,7 +5,7 @@
 
 A browser-based tool that identifies the closest matching steel grades from a client's chemical composition — and verifies whether that composition meets a target grade's requirements.
 
-🔗  **Démo en ligne** : **[Materials-explorer.netlify.app](https://materials-selector-wealthfinpilot.netlify.app)** 👆
+🔗  **Démo en ligne** : **[sebastienoger.ca/projets/materials-explorer](https://sebastienoger.ca/projets/materials-explorer)** 👆
 
 ![Materials Identifier interface](assets/Materials-Identifier.jpeg)
 
@@ -81,7 +81,7 @@ src/
   main.js      UI — form, silo selection, result rendering
   style.css    design system (OKLCH palette, WCAG AA)
 test/
-  engine.test.mjs   identity and unit tests (44/44 Fe01, 12/12 Fe30)
+  engine.test.mjs   identity and unit tests (203/203 Fe01, 183/183 Fe30)
 docs/
   source-analysis.md   algorithm derivation and data inventory
   architecture.md      technical decisions
