@@ -18,7 +18,7 @@ V1 is stable and deployed. V2 adds:
 3. A new "Reverse" tab with two features: grade lookup and compliance check
 
 Do not touch `src/engine.js` or the existing main tab unless a bug is found.
-Run `node test/engine.test.mjs` after any change — 44/44 + 12/12 must pass.
+Run `node tests/engine.test.mjs` after any change — 44/44 + 12/12 must pass.
 
 ---
 
@@ -38,7 +38,7 @@ material-selector/
 │   └── fe30_requis.json   # [V2] compliance requirements for Fe30
 ├── scripts/
 │   └── extract_v2.py      # [V2] extracts Add + Requis from xlsx → JSON
-├── test/
+├── tests/
 │   └── engine.test.mjs
 ├── docs/
 │   ├── source-analysis.md
@@ -170,7 +170,7 @@ one that misses C (`w=500`). `match` is naturally bounded in `[0, 1]` — no cap
 3. Build Reverse tab — Section A (grade lookup) first
 4. Build Reverse tab — Section B (compliance check)
 5. Manual test: run compliance check on at least 2 known grades, verify PASS/FAIL logic
-6. `node test/engine.test.mjs` (identity 203/203 + 183/183 after expansion — co-top
+6. `node tests/engine.test.mjs` (identity 203/203 + 183/183 after expansion — co-top
    ties allowed for chemically indistinguishable grades) and
-   `node test/compliance.test.mjs` (compliance engine)
+   `node tests/compliance.test.mjs` (compliance engine)
 7. Commit with logical messages, update README if needed

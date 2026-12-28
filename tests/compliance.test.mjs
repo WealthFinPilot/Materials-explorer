@@ -1,4 +1,4 @@
-// Node test for compliance.js — no dependencies. Run: node test/compliance.test.mjs
+// Node test for compliance.js — no dependencies. Run: node tests/compliance.test.mjs
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';

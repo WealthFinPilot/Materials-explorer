@@ -23,7 +23,7 @@ material-selector/
 ├── data/
 │   ├── fe01.json     # silo aciers carbone (44 alliages)
 │   └── fe30.json     # silo inox (12 alliages)
-├── test/
+├── tests/
 │   └── engine.test.mjs  # validation Node du moteur vs comportement xlsm
 ├── docs/
 │   ├── source-analysis.md
@@ -69,4 +69,18 @@ Fonction pure `rank(input, silo)` :
 
 ## Validation
 
-`test/engine.test.mjs` (Node, sans dépendance) : test d'identité — chaque alliage, injecté comme entrée, doit ressortir 1er. Attendu 44/44 (Fe01) et 12/12 (Fe30), conforme au comportement du xlsm.
+`tests/engine.test.mjs` (Node, sans dépendance) : test d'identité — chaque alliage, injecté comme entrée, doit ressortir 1er. Attendu 44/44 (Fe01) et 12/12 (Fe30), conforme au comportement du xlsm.
+
+## Dossiers
+
+Ajouter un dossier est libre. Scinder se fait en sous-dossiers. Dans les deux cas, une ligne ici ; pour une scission, la date et la raison dans la colonne Rôle. Un dossier de la base ne se renomme pas.
+
+| Dossier | Rôle | Publié | À la clôture |
+|---|---|---|---|
+| `src/` | moteur de calcul, contrôle de conformité et interface | oui | gardé |
+| `data/` | bases d'alliages et exigences par silo, en JSON | oui | gardé |
+| `scripts/` | extraction des données depuis le classeur source | oui | gardé |
+| `tests/` | tests Node du moteur et de la conformité | oui | gardé |
+| `docs/` | analyse de la source et décisions d'architecture | oui | gardé |
+| `assets/` | images et capture d'écran | oui | gardé |
+| `vba/` | code source du classeur, exporté en texte ; exclu par `.gitignore` | non | gardé |

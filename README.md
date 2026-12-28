@@ -69,7 +69,7 @@ python -m http.server 8000
 Run the engine unit tests (Node, no dependencies):
 
 ```bash
-node test/engine.test.mjs
+node tests/engine.test.mjs
 ```
 
 ## Repository layout
@@ -80,7 +80,7 @@ src/
   engine.js    pure matching engine — normalisation, similarity, ranking
   main.js      UI — form, silo selection, result rendering
   style.css    design system (OKLCH palette, WCAG AA)
-test/
+tests/
   engine.test.mjs   identity and unit tests (203/203 Fe01, 183/183 Fe30)
 docs/
   source-analysis.md   algorithm derivation and data inventory

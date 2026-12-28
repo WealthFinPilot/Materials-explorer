@@ -1,4 +1,4 @@
-// Node test for engine.js — no dependencies. Run: node test/engine.test.mjs
+// Node test for engine.js — no dependencies. Run: node tests/engine.test.mjs
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
