@@ -2,7 +2,6 @@
 OES-DataBase_R01.xlsm
 *.xlsm
 *.xlsx
-vba-code/
 vba/
 *.bas
 *.cls
