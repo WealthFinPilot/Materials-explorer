@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="t" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">A measured composition goes through two engines: one ranks similar references, the other checks grade limits.</title>
+  <rect width="960" height="300" rx="10" fill="#f8fafc"/>
+  <g fill="none" stroke="#1f6fd1" stroke-width="3">
+    <path d="M230 150 C290 150 290 85 350 85"/><path d="M230 150 C290 150 290 215 350 215"/>
+    <path d="M610 85 H700"/><path d="M610 215 H700"/>
+  </g>
+  <g fill="#1f6fd1"><path d="M350 85l-12-7v14z"/><path d="M350 215l-12-7v14z"/><path d="M700 85l-12-7v14z"/><path d="M700 215l-12-7v14z"/></g>
+  <g fill="#fff" stroke="#cbd5e1" stroke-width="1.5">
+    <rect x="30" y="105" width="200" height="90" rx="8"/><rect x="350" y="40" width="260" height="90" rx="8"/>
+    <rect x="350" y="170" width="260" height="90" rx="8"/><rect x="700" y="40" width="230" height="90" rx="8"/>
+    <rect x="700" y="170" width="230" height="90" rx="8"/>
+  </g>
+  <g text-anchor="middle" fill="#0f172a" font-size="19" font-weight="600">
+    <text x="130" y="146">Measured steel</text><text x="480" y="81">Compare</text><text x="480" y="211">Check</text>
+    <text x="815" y="81">Ten closest</text><text x="815" y="211">Pass or fail</text>
+  </g>
+  <g text-anchor="middle" fill="#475569" font-size="15">
+    <text x="130" y="172">% of each element</text><text x="480" y="107">386 reference compositions</text><text x="480" y="237">330 grade specifications</text>
+    <text x="815" y="107">ranked by score</text><text x="815" y="237">element by element</text>
+  </g>
+</svg>

@@ -5,8 +5,8 @@
 Browser-based tool for matching a client's steel sample against a reference database.
 Stack: HTML/CSS/JS vanilla — zero dependencies, zero build step.
 Deployed on Netlify via GitHub CI/CD (publish directory = root).
-Live: https://materials-selector-wealthfinpilot.netlify.app
-Repo: https://github.com/WealthFinPilot/material-selector
+Live: https://sebastienoger.ca/app/materials-explorer/
+Repo: https://github.com/WealthFinPilot/Materials-explorer
 
 ---
 
@@ -18,7 +18,7 @@ V1 is stable and deployed. V2 adds:
 3. A new "Reverse" tab with two features: grade lookup and compliance check
 
 Do not touch `src/engine.js` or the existing main tab unless a bug is found.
-Run `node tests/engine.test.mjs` after any change — 44/44 + 12/12 must pass.
+Run `node tests/engine.test.mjs` after any change — 203/203 + 183/183 must pass.
 
 ---
 
@@ -32,8 +32,8 @@ material-selector/
 │   ├── main.js            # Main tab UI
 │   └── style.css          # Design system — OKLCH palette, WCAG AA
 ├── data/
-│   ├── fe01.json          # 44 carbon steels — composition + weights
-│   ├── fe30.json          # 12 stainless steels — composition + weights
+│   ├── fe01.json          # 203 carbon and low-alloy steels — composition + weights
+│   ├── fe30.json          # 183 stainless steels — composition + weights
 │   ├── fe01_requis.json   # [V2] compliance requirements for Fe01
 │   └── fe30_requis.json   # [V2] compliance requirements for Fe30
 ├── scripts/

@@ -1,6 +1,10 @@
 # Étape 1 — Analyse des sources
 
 > Inventaire extrait de `OES-DataBase_R01.xlsm`, des modules `.bas` et du PDF `Choix des matériaux.pdf`.
+> **Effectifs de la V1.** Ce document décrit le classeur d'origine : 44 aciers au carbone et 12 inox. La V2 y a ajouté
+> 159 et 171 nuances normalisées ; les bases publiées dans `data/` comptent donc 203 et 183 alliages.
+> Les essais du § 3.4 portent sur les bases de la V1.
+>
 > Aucune valeur n'est inventée. Toutes les données proviennent des fichiers sources.
 
 ---

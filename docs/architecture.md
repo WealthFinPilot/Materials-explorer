@@ -7,7 +7,7 @@
 - **Données statiques JSON** chargées via `fetch()` au démarrage.
 - Déploiement **Netlify statique** : publication directe de la racine, pas d'étape de build.
 
-Justification : l'outil source est autonome (Excel offline) ; l'application doit l'être aussi. Code lisible par un recruteur technique, déploiement trivial.
+Justification : l'outil source est autonome (Excel offline) ; l'application doit l'être aussi. Code lisible, déploiement trivial.
 
 > La skill `frontend-design` (`/mnt/skills/public/...`) n'est pas disponible sur la machine. Les directives UI de `CLAUDE.md` font foi : ton industriel/technique, grille de saisie un champ par élément, pas de typo/couleur générique (pas d'Inter/Arial/purple gradient).
 
@@ -21,8 +21,8 @@ material-selector/
 │   ├── main.js       # UI : lecture formulaire, appel moteur, rendu résultats
 │   └── style.css
 ├── data/
-│   ├── fe01.json     # silo aciers carbone (44 alliages)
-│   └── fe30.json     # silo inox (12 alliages)
+│   ├── fe01.json     # silo aciers carbone (203 alliages)
+│   └── fe30.json     # silo inox (183 alliages)
 ├── tests/
 │   └── engine.test.mjs  # validation Node du moteur vs comportement xlsm
 ├── docs/
@@ -69,7 +69,7 @@ Fonction pure `rank(input, silo)` :
 
 ## Validation
 
-`tests/engine.test.mjs` (Node, sans dépendance) : test d'identité — chaque alliage, injecté comme entrée, doit ressortir 1er. Attendu 44/44 (Fe01) et 12/12 (Fe30), conforme au comportement du xlsm.
+`tests/engine.test.mjs` (Node, sans dépendance) : test d'identité — chaque alliage, injecté comme entrée, doit obtenir le meilleur score, seul ou ex æquo. Attendu 203/203 (Fe01) et 183/183 (Fe30).
 
 ## Dossiers
 

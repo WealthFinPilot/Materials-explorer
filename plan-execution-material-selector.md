@@ -136,7 +136,7 @@
 
 ## Étape 7 — Finalisation du README
 
-**Objectif** : Produire un README orienté recruteur, sans révéler l'intention de portfolio.
+**Objectif** : Produire un README qui présente le problème, la solution et ses limites.
 
 **Actions Claude Code** :
 1. Rédiger `README.md` en anglais selon les règles définies dans `CLAUDE.md` :
@@ -144,14 +144,13 @@
    - Décrire la solution technique (algorithme, stack).
    - Inclure un lien vers l'application Netlify.
    - Inclure une capture d'écran ou GIF de l'interface.
-   - Mentionner les compétences techniques démontrées (sans en faire une liste de mots-clés).
-2. Vérifier : pas de mention de "portfolio", pas de ton marketing, pas de formulation générique type "this project demonstrates my skills".
+2. Vérifier : ton sobre, chaque chiffre vérifiable dans les données.
 3. Commiter : `docs: add README`.
 4. Vérifier le rendu sur GitHub.
 
 **Point de validation final** :
-- README lisible et crédible comme un projet réel, pas comme un exercice scolaire.
+- README lisible par un non-initié.
 - Lien Netlify fonctionnel depuis le README.
-- Repo prêt à être partagé dans une candidature ou sur LinkedIn.
+- Repo prêt à être partagé.
 
 **Livrable final** : repo GitHub public complet + application Netlify déployée.
