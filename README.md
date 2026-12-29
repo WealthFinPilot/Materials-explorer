@@ -2,9 +2,11 @@
 
 Finds the reference steels closest to a measured chemical composition, then checks that composition against standard grade limits.
 
+Find this project on my portfolio: **[Materials Explorer](https://sebastienoger.ca/projets/materials-explorer)**
+
 ![A measured steel and its closest references, ranked by score](assets/identify.png)
 
-**[Try it in your browser](https://sebastienoger.ca/app/materials-explorer/)** · [Project page](https://sebastienoger.ca/projets/materials-explorer)
+**[Try it in your browser](https://sebastienoger.ca/app/materials-explorer/)**
 
 **386** reference compositions · **330** grade specifications · **18** chemical elements
 
