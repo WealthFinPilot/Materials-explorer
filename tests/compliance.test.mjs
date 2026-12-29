@@ -49,6 +49,17 @@ const failC = evaluateGrade({ C: 0.20, Mn: 0.40, P: 0.02, S: 0.03 }, fe01.weight
 ok(failC.verdict === 'FAIL' && failC.validated === 3, 'C out of spec -> FAIL');
 ok(near(failC.match, 0.5), `C fail weighted match = 0.5 (got ${failC.match})`);
 
+// AISI 6150: vanadium is a MINIMUM (0.15 min), the only one in the carbon family.
+// A bare "0.15" in the source reads as a maximum and inverts the verdict.
+const g6150 = fe01req.find((g) => g.grade === '6150');
+const with6150V = (V) => evaluateGrade(
+  { C: 0.50, Mn: 0.80, P: 0.02, S: 0.02, Si: 0.25, Cr: 0.95, V }, fe01.weights, g6150);
+ok(with6150V(0.18).verdict === 'PASS', '6150 with V 0.18 -> PASS');
+ok(with6150V(0.15).verdict === 'PASS', '6150 with V 0.15 (at the limit) -> PASS');
+const lowV = with6150V(0.05);
+ok(lowV.verdict === 'FAIL' && lowV.details.filter((d) => !d.pass).map((d) => d.el).join() === 'V',
+  '6150 with V 0.05 -> FAIL on V only');
+
 // A trace-only miss must score higher than a C miss (weighting works).
 // Synthetic grade: C≤0.10 (w500) + Pb≤0.01 (w10). Miss Pb -> match 500/510; miss C -> 10/510.
 const synth = { nb_requis: 2, requirements: { C: '0.10', Pb: '0.01' } };
