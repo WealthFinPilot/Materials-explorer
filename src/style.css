@@ -212,6 +212,7 @@ form { padding: var(--s5); }
   background: var(--warn-weak); color: var(--warn); font-size: 13px;
   display: flex; gap: var(--s2);
 }
+.warning[hidden] { display: none; }
 .warning strong { font-weight: 700; }
 .results { padding: var(--s2) var(--s5) var(--s5); display: grid; gap: var(--s2); }
 
